@@ -1,4 +1,4 @@
-.name: Bot notizie
+name: Bot notizie
 on:
   schedule:
     - cron: "*/5 * * * *"
